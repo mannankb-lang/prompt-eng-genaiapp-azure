@@ -1,6 +1,6 @@
 # Prompt Engineering GenAI App: Azure adaptation
 
-Source: https://github.com/mannankb-lang/prompt-eng-genaiapp (Flask front end and AWS Lambda backend).
+
 
 This is a **functional Azure adaptation** of the original Flask app's `/`, `/send_message`, and `/clear_conversation` routes. The AWS API Gateway/Lambda/Bedrock integration is replaced by a direct Azure OpenAI call from Flask. The original UI assets and Lambda implementation are not copied into this package; a replacement chat UI is included. No Azure resources are provisioned.
 
